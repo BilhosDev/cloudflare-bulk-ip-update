@@ -1,0 +1,16 @@
+# Run logs produced by the script
+cf-update-*.csv
+
+# Local env / secrets
+.env
+.env.local
+*.local.ps1
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
